@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+
+<style>
+
+        /* B. Using Combinator Selector*/
+
+/* B1. combinator selector s*/
+
+    a {
+    color: red; 
+    }
+
+/* B2. target first <h2> using combinator selector*/
+
+    nav > h2 {
+    background-color: palevioletred;
+    color: white ;
+    }
+
+/* B3. target first <p> tag & change the text color*/
+
+    nav p:first-of-type{
+    color: red;
+    }
+
+    /* C. Using Attribute selector*/
+
+/* C1. target the anchor tag with attribute "href" */
+
+    a[href] {
+        color: red;
+        text-decoration: none;
+    }
+
+/* C2. Target the anchor tag with the attribute of class name “active” */
+
+    a[class="active"] {
+        color: rgb(22, 160, 75);
+        text-decoration: underline;
+        font-style: italic;
+    }
+
+/* C3. Target the anchor tag with the attribute of the target whose value is “_self */
+
+a[target="_self"] {
+    background-color:pink ;
+}
+
+/* D. Using the Pseudo selectors */
+
+/* D1.Target the last <p> tag and add “...” i.e. three dots after its value */
+
+p:last-of-type::after {
+    content: "...";
+}
+
+/* D2.Target the list of bullet points and change the color of the bullet points .*/
+
+ul li::marker {
+    color: mediumvioletred;
+}
+
+/* D3. select the first letter of the 2nd <p> tag, and change the color to red & increase the font size to 30px */
+
+p:nth-of-type(2)::first-letter {
+    color: red;
+    font-size: 30px;
+}
+
+</style>
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <h2>TOI</h2>
+            <div>
+                <h2>Menu</h2>
+                <ul>
+                    <li><a href="#" target="_blank">Home</a></li>
+                    <li><a href="#" class="active" target="_self">About</a></li>
+                    <li><a href="#" target="_blank">Services</a></li>
+                    <li><a href="#" target="_blank">Contact</a></li>
+                </ul>
+            </div>
+
+            <p> The times of India </p>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto facilis quaerat quasi porro nesciunt excepturi iure asperiores nisi necessitatibus et.
+            </p>
+
+            <p>read articles</p>
+        </nav>
+    </header>
+
+</body>
+</html>
